@@ -1,0 +1,3 @@
+Creating content that matches the target audience’s search intent can boost your ranking on search engines. Here are some ChatGPT prompts to help you with the research and classification of audience search intent:
+
+What would be the user search intents for the keyword [keyword]Classify possible search intents for a website in the [industry/niche]Research X keywords for [topic] and organize these keywords based on their search intent (transactional, informational, commercial). Present this information in a table format.Can you provide a list of X long-tail keywords related to [topic] and explain their corresponding search intent?Here is a list of keywords [Add keyword list]. Classify the search intent for each in a tabular format.
