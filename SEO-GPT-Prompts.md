@@ -1,11 +1,11 @@
 1. [Topic Generation & LSI Keywords](https://github.com/jsmarshall2465/seo/wiki/Topic-Generation-&-LSI-Keywords)
-2. Content Improvement for Increased Ranking
-3. SEO Writing Assistant
-4. Keyword Research
-5. Meta Title Optimization
-6. Creating Topics for Content Gap
-7. Generate Internal Linking Recommendations
-8. Compare the E-A-T of your website to your competitors
-9. Prompt Generator
-10. Classify audience search intent using ChatGPT prompts
-11. Meta Titles
+2. [Content Improvement for Increased Ranking](https://github.com/jsmarshall2465/seo/wiki/Content-Improvement-for-Increased-Ranking)
+3. [SEO Writing Assistant](https://github.com/jsmarshall2465/seo/wiki/SEO-Writing-Assistant)
+4. [Keyword Research](https://github.com/jsmarshall2465/seo/wiki/Keyword-Research)
+5. [Meta Title Optimization](https://github.com/jsmarshall2465/seo/wiki/Meta-Title-Optimization)
+6. [Creating Topics for Content Gap](https://github.com/jsmarshall2465/seo/wiki/Creating-Topics-for-Content-Gap)
+7. [Generate Internal Linking Recommendations](https://github.com/jsmarshall2465/seo/wiki/Generate-Internal-Linking-Recommendations)
+8. [Compare the E-A-T of your website to your competitors](https://github.com/jsmarshall2465/seo/wiki/Compare-the-E%E2%80%90A%E2%80%90T-of-your-website-to-your-competitors)
+9. [Prompt Generator](https://github.com/jsmarshall2465/seo/wiki/Prompt-generator)
+10. [Classify audience search intent using ChatGPT prompts](https://github.com/jsmarshall2465/seo/wiki/Classify-audience-search-intent-using-ChatGPT-prompts)
+11. [Meta Titles](https://github.com/jsmarshall2465/seo/wiki/Meta-Titles)
